@@ -1,31 +1,34 @@
-# 🐣 Front-End Developer
+<div align="center">
 
-🌱 **FRONT-END** <br />
-![TypeScript](https://img.shields.io/badge/TypeScript-black?logo=Typescript)
-![React](https://img.shields.io/badge/React-black?logo=react)
-![Next.JS](https://img.shields.io/badge/Next.JS-black?logo=Next.JS)
-![AntDesign](https://img.shields.io/badge/AntDesign-black?logo=AntDesign)
+# Hi, I'm Paige Kim 👋
 
-🌱 **BACK-END** <br />
-![Node.js](https://img.shields.io/badge/Node.js-black?logo=node.js)
-![Express](https://img.shields.io/badge/Express-black?logo=express)
-![Strapi](https://img.shields.io/badge/Strapi-black?logo=Strapi)
-![GraphQL](https://img.shields.io/badge/GraphQL-black?logo=GraphQL)
-![MySql](https://img.shields.io/badge/MySQL-black?logo=mysql)
+**Full-stack engineer working with React, Next.js and TypeScript**
 
-🛠 **TOOLS** <br />
-![AWS](https://img.shields.io/badge/AWS-black?logo=Amazon-AWS)
-![Docker](https://img.shields.io/badge/Docker-black?logo=docker)
-![Slack](https://img.shields.io/badge/Slack-black?logo=slack)	 
-![Zeplin](https://img.shields.io/badge/Zeplin-black)
+I build web and mobile products in Korea and North America, in English and Korean.<br/>
+I started out in hospitality, and I still think about the customer first.
 
-🛠 **BI-TOOLS** <br />
-![Kibana](https://img.shields.io/badge/Kibana-black?logo=Kibana)
-![Retool](https://img.shields.io/badge/Retool-black?logo=Retool)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jooheepaigekim-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jooheepaigekim)
+[![Medium](https://img.shields.io/badge/Medium-paigekim29-000000?style=flat-square&logo=medium&logoColor=white)](https://paigekim29.medium.com/)
 
-📫 **How to reach me:** <br />
-email: paigekim29@gmail.com <br />
-blog: https://paigekim29.medium.com/ <br />
-<br />
+</div>
 
-<img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=paigekim29&" alt="paigekim29" />
+---
+
+### 🛠 Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### 🚀 Recent work
+
+- Led **Seller Org Onboarding** from discovery to production launch, without a dedicated PM
+- Shipped the **OpenAI ads** integration and conversion tracking
+- Contribute to **Meta/Lexical** open source
+- Building **[MOODAM](https://shop.moodamlight.com)** and **[Kkaejoh](https://myrestroom-korea.web.app/)** on the side. I built the MOODAM shop end to end, from the storefront to payments.
